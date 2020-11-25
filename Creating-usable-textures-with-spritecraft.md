@@ -6,5 +6,6 @@ Tutorial from Mulchos Imgur https://imgur.com/a/afUOc
 
 In this tutorial I go over the process of creating a usable minecraft-texture from basically any image.
 
+![mulcho_textures_2](https://user-images.githubusercontent.com/28312674/100228775-7c421b00-2f23-11eb-9d8e-5c73bdc41a01.png)
 
 So for our tutorial I chose to go with this bark. It has a nice shape with strong lines that will be visible even at lower resoultions. I want to use it as a rock texture in my project, so we have to do some minor recoloring later.
